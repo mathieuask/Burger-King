@@ -1,0 +1,152 @@
+BURGER KING FRANCE: BALANCED SCORECARD STRATEGY
+Enhanced English Presentation
+
+================================================================================
+INTRODUCTION: BURGER KING OVERVIEW
+================================================================================
+
+Burger King is the second-largest fast-food hamburger chain in the world, founded in 1954. The company positions itself as an alternative to McDonald's through a strategy focused on customization ("Have it your way"), larger portions, and flame-grilled cooking.
+
+In France, Burger King faces intense competition and increasingly demanding consumers regarding quality and value for money. The company must balance profitability, customer satisfaction, operational efficiency, and innovation.
+
+VISION:
+"To be the preferred fast-food brand, delivering an exceptional customer experience through premium quality products and fast service."
+
+STRATEGY:
+Differentiate through flame-grilled ingredient quality, menu innovation, and operational excellence while maintaining competitive prices.
+
+================================================================================
+THE BALANCED SCORECARD: FOUR PERSPECTIVES WITH OBJECTIVES
+================================================================================
+
+-------------------------------------------
+1. FINANCIAL PERSPECTIVE
+-------------------------------------------
+
+Objectives:
+• Increase Burger King France's profitability by 10% in revenue growth (from 145 million to 160 million euros)
+  Indicator: Percentage of revenue
+
+• Enhance visibility by opening at least 60 new establishments during 2025
+  Indicator: Number of new locations opened
+
+
+-------------------------------------------
+2. CUSTOMER PERSPECTIVE
+-------------------------------------------
+
+Objectives:
+• Improve customer satisfaction (target: score above 4/5 per establishment on Google Maps) and remain the favorite fast-food chain of French consumers
+  Indicators: Google Maps score and ranking among French consumers' favorite fast-food restaurants
+
+
+-------------------------------------------
+3. INTERNAL PROCESSES PERSPECTIVE
+-------------------------------------------
+
+Objectives:
+• Optimize inventory management by reducing waste by 20% and ensuring proper waste sorting
+  Indicator: Food Waste Ratio
+
+• Limit excess inventory and implement a recovery process to minimize waste
+  Indicator: Food Waste Ratio
+
+
+-------------------------------------------
+4. LEARNING AND GROWTH PERSPECTIVE
+-------------------------------------------
+
+Objectives:
+• Improve employee retention rates
+  Context: According to international statistics, only 48% of Burger King employees say they would not leave their job currently, meaning approximately 52% are considering leaving
+  Target: Retain at least 60% of employees
+  Indicator: Employee retention rate
+
+
+================================================================================
+ANALYSIS OF RELATIONSHIPS BETWEEN OBJECTIVES AND STRATEGY
+================================================================================
+
+-------------------------------------------
+1. RELATIONSHIPS BETWEEN PERSPECTIVES
+-------------------------------------------
+
+A. Learning and Growth → Customer Perspective
+
+Better-trained and more motivated employees (through improved retention) reduce errors, waiting times, and turnover costs. They also build relationships with customers, which increases customer loyalty.
+
+Direct link: Competent and stable teams enable better execution of internal processes.
+
+
+B. Internal Processes → Customer Perspective
+
+Better inventory management and waste sorting ensure product availability, limit stockouts, and enhance the image of a responsible brand.
+
+Direct link: Smooth and sustainable processes increase customer satisfaction and loyalty.
+
+
+C. Customer Perspective → Financial Perspective
+
+Customer satisfaction above 4/5 on Google Maps attracts more consumers and encourages repeat purchases.
+
+Direct link: A satisfied and loyal customer generates more revenue and sustainable profitability, contributing to increased net income.
+
+
+-------------------------------------------
+2. RELATIONSHIPS BETWEEN OBJECTIVES THEMSELVES
+-------------------------------------------
+
+Linked Objective | Main Relationship | Expected Effect
+----------------------------------------
+Inventory Management ↔ Profitability | Less waste = lower costs | Increase in net income
+
+Customer Satisfaction ↔ Loyalty | Satisfied customers join loyalty program | Increase in recurring revenue
+
+Loyalty ↔ Profitability | Loyal customers = more visits, higher average basket | Improvement in overall net income
+
+
+-------------------------------------------
+3. RELATIONSHIPS BETWEEN OBJECTIVES AND STRATEGY
+-------------------------------------------
+
+Strategic Objective | Link to Burger King France's Overall Strategy
+----------------------------------------
+Increase profitability | Reflects the priority of sustainable growth in the French market through efficiency and satisfaction
+
+Improve satisfaction and loyalty | Aligns the brand with its vision of being the favorite fast-food of French consumers
+
+Reduce service time and optimize inventory | Supports the strategy of operational excellence and fast, reliable customer experience
+
+Develop digital skills and reduce turnover | Guarantees the company's ability to evolve, innovate, and ensure long-term service consistency
+
+
+================================================================================
+VISUAL SYNTHESIS: CAUSE-AND-EFFECT CHAIN
+================================================================================
+
+Learning & Growth (Employee retention, digital skills development)
+    ↓
+Internal Processes (Fast service, sustainable management, waste reduction)
+    ↓
+Satisfied and Loyal Customers
+    ↓
+Increased Revenue and Sustainable Profitability
+
+
+================================================================================
+CONCLUSION
+================================================================================
+
+The relationships between the four perspectives demonstrate strategic coherence: each objective feeds into the next in a long-term logic.
+
+By investing in training, motivation, and digitalization of employees, Burger King France improves its operational processes, which strengthens customer satisfaction and loyalty, ultimately leading to measurable improvement in profitability.
+
+The Balanced Scorecard allows Burger King to connect human, operational, and financial performance within a unified vision. This integrated approach addresses the myopia problem often associated with focusing solely on short-term financial metrics.
+
+Through this framework, Burger King France can:
+• Monitor both leading indicators (employee satisfaction, process efficiency) and lagging indicators (financial results)
+• Make informed decisions that balance short-term performance with long-term value creation
+• Align all levels of the organization around common strategic objectives
+• Create sustainable competitive advantage in the French fast-food market
+
+The success of this strategy depends on consistent execution across all four perspectives and continuous monitoring of the causal relationships that drive performance.
