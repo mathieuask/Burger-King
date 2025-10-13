@@ -127,6 +127,11 @@ document.addEventListener('DOMContentLoaded', function() {
     // ===================================
     navLinks.forEach(link => {
         link.addEventListener('click', function(e) {
+            // Skip QR Code and Fullscreen buttons - they have their own handlers
+            if (this.id === 'qrButton' || this.id === 'fullscreenButton') {
+                return;
+            }
+
             e.preventDefault();
             const targetId = this.getAttribute('href');
             const targetSection = document.querySelector(targetId);
