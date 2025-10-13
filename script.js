@@ -137,13 +137,14 @@ document.addEventListener('DOMContentLoaded', function() {
     // ===================================
     navLinks.forEach(link => {
         link.addEventListener('click', function(e) {
-            // Skip QR Code and Fullscreen buttons - they have their own handlers
-            if (this.id === 'qrButton' || this.id === 'fullscreenButton') {
+            const targetId = this.getAttribute('href');
+
+            // Skip QR Code, Fullscreen buttons, and invalid hrefs
+            if (this.id === 'qrButton' || this.id === 'fullscreenButton' || !targetId || targetId === '#') {
                 return;
             }
 
             e.preventDefault();
-            const targetId = this.getAttribute('href');
             const targetSection = document.querySelector(targetId);
 
             if (targetSection) {
