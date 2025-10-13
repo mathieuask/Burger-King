@@ -70,26 +70,36 @@ document.addEventListener('DOMContentLoaded', function() {
     if (fullscreenButton) {
         fullscreenButton.addEventListener('click', function(e) {
             e.preventDefault();
+            console.log('Fullscreen button clicked');
             toggleFullscreen();
         });
     }
 
     function toggleFullscreen() {
+        console.log('toggleFullscreen called');
+
         if (!document.fullscreenElement && !document.webkitFullscreenElement &&
             !document.mozFullScreenElement && !document.msFullscreenElement) {
             // Enter fullscreen
+            console.log('Entering fullscreen...');
             const elem = document.documentElement;
+
             if (elem.requestFullscreen) {
-                elem.requestFullscreen();
+                elem.requestFullscreen().catch(err => {
+                    console.error('Error entering fullscreen:', err);
+                });
             } else if (elem.webkitRequestFullscreen) { // Safari
                 elem.webkitRequestFullscreen();
             } else if (elem.mozRequestFullScreen) { // Firefox
                 elem.mozRequestFullScreen();
             } else if (elem.msRequestFullscreen) { // IE/Edge
                 elem.msRequestFullscreen();
+            } else {
+                console.error('Fullscreen API not supported');
             }
         } else {
             // Exit fullscreen
+            console.log('Exiting fullscreen...');
             if (document.exitFullscreen) {
                 document.exitFullscreen();
             } else if (document.webkitExitFullscreen) { // Safari
