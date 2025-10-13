@@ -219,15 +219,25 @@ p {
     box-shadow: var(--shadow-lg);
 }
 
-/* QR Code Link in Navbar */
-.qr-link {
+/* QR Code & Fullscreen Links in Navbar */
+.qr-link,
+.fullscreen-link {
     display: flex;
     align-items: center;
     gap: 0.5rem;
 }
 
-.qr-link svg {
+.qr-link svg,
+.fullscreen-link svg {
     vertical-align: middle;
+}
+
+.fullscreen-link {
+    transition: var(--transition);
+}
+
+.fullscreen-link:hover svg {
+    transform: scale(1.1);
 }
 
 /* QR Code Modal */
