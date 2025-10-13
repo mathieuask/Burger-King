@@ -219,6 +219,93 @@ p {
     box-shadow: var(--shadow-lg);
 }
 
+/* QR Code Link in Navbar */
+.qr-link {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.qr-link svg {
+    vertical-align: middle;
+}
+
+/* QR Code Modal */
+.qr-modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(5px);
+    animation: fadeIn 0.3s ease-out;
+}
+
+.qr-modal.active {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.qr-modal-content {
+    background: var(--bk-white);
+    padding: 3rem;
+    border-radius: 25px;
+    box-shadow: var(--shadow-lg);
+    text-align: center;
+    max-width: 450px;
+    animation: slideIn 0.3s ease-out;
+}
+
+.qr-modal-content h3 {
+    font-size: 1.75rem;
+    color: var(--bk-dark);
+    margin-bottom: 2rem;
+    font-weight: 700;
+}
+
+.qr-modal-image {
+    width: 300px;
+    height: 300px;
+    margin: 0 auto;
+    display: block;
+    border-radius: 15px;
+    background: white;
+    padding: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.qr-modal-url {
+    margin-top: 1.5rem;
+    margin-bottom: 0;
+    font-size: 1rem;
+    color: var(--bk-gray);
+    font-weight: 500;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
 /* Sections */
 .section {
     padding: 5rem 0;
@@ -738,6 +825,21 @@ p {
 
     .hero-subtitle {
         font-size: 1.25rem;
+    }
+
+    .qr-modal-content {
+        padding: 2rem;
+        margin: 1rem;
+        max-width: 90%;
+    }
+
+    .qr-modal-image {
+        width: 250px;
+        height: 250px;
+    }
+
+    .qr-modal-content h3 {
+        font-size: 1.5rem;
     }
 
     .section-title {

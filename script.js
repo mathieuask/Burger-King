@@ -30,6 +30,36 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 
     // ===================================
+    // QR Code Modal
+    // ===================================
+    const qrButton = document.getElementById('qrButton');
+    const qrModal = document.getElementById('qrModal');
+
+    // Open modal when clicking QR button
+    if (qrButton) {
+        qrButton.addEventListener('click', function(e) {
+            e.preventDefault();
+            qrModal.classList.add('active');
+        });
+    }
+
+    // Close modal when clicking outside the modal content
+    if (qrModal) {
+        qrModal.addEventListener('click', function(e) {
+            if (e.target === qrModal) {
+                qrModal.classList.remove('active');
+            }
+        });
+    }
+
+    // Close modal with Escape key
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && qrModal.classList.contains('active')) {
+            qrModal.classList.remove('active');
+        }
+    });
+
+    // ===================================
     // Smooth Scrolling for Navigation Links
     // ===================================
     navLinks.forEach(link => {

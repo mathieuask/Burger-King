@@ -23,6 +23,15 @@
                 <li><a href="#perspectives" class="nav-link">Strategy</a></li>
                 <li><a href="#relationships" class="nav-link">Impact</a></li>
                 <li><a href="#conclusion" class="nav-link">Conclusion</a></li>
+                <li><a href="#" class="nav-link qr-link" id="qrButton">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="14" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                    </svg>
+                    QR Code
+                </a></li>
             </ul>
             <div class="hamburger" id="hamburger">
                 <span></span>
@@ -31,6 +40,15 @@
             </div>
         </div>
     </nav>
+
+    <!-- QR Code Modal -->
+    <div id="qrModal" class="qr-modal">
+        <div class="qr-modal-content">
+            <h3>Scan to view on mobile</h3>
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://mathieuask.github.io/Burger-King/" alt="QR Code" class="qr-modal-image">
+            <p class="qr-modal-url">mathieuask.github.io/Burger-King</p>
+        </div>
+    </div>
 
     <!-- Hero Section -->
     <section id="home" class="hero">
